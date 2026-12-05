@@ -1,41 +1,70 @@
-# Hi, I'm Nsimba Rafael 👋
+# 👋 Hi, I'm Nsimba Rafael
 
-### Software Developer | Python & Django | SaaS Builder
+### Software Developer | Python & Django | SaaS Builder 🇦🇴
 
-I'm a software developer passionate about building practical, reliable, and scalable web applications.
+I build practical, reliable, and scalable web applications focused on solving real-world problems.
 
-I enjoy turning ideas into software products that solve real-world problems, with a focus on backend development, clean architecture, and database-driven applications.
+I'm passionate about backend development, software architecture, databases, and creating useful digital products.
+
+---
 
 ## 🚀 Featured Project
 
 ### SchoolMove — School Transport Management SaaS
 
-SchoolMove is a SaaS platform designed to help schools and transport providers manage school transportation operations.
+A platform designed to simplify school transportation management for schools and transport providers.
 
-The platform focuses on:
+**Key features:**
 - Student and guardian management
-- Transport routes and vehicles
-- Payments and financial management
-- Organization-based access and permissions
-- Notifications and reporting
+- Routes and vehicle management
+- Payments and financial control
+- Multi-tenant architecture
+- User permissions and notifications
+- Reports and document generation
 
-🔗 [Visit SchoolMove](https://schoolmove.onrender.com)
+🔗 **[Explore SchoolMove](https://schoolmove.onrender.com)**
 
-## 🛠️ Tech Stack
+---
 
-**Backend:** Python, Django  
-**Database:** PostgreSQL  
-**Frontend:** HTML, CSS, JavaScript  
-**Tools:** Git, GitHub, REST APIs
+## 💻 Technologies & Tools
 
-## 🌱 Currently Working On
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,html,css,js,git,github,vscode&theme=dark" alt="Technologies"/>
+</p>
 
-- Developing and improving SchoolMove
-- Building secure multi-tenant web applications
-- Improving my software engineering skills
+---
+
+## 📊 GitHub Statistics
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NsimbaRafael&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsimbaRafael&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=NsimbaRafael&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+
+---
+
+## 🌱 Currently
+
+- Building and improving SchoolMove
+- Developing secure multi-tenant applications
+- Exploring better software architecture practices
+- Continuously improving my development skills
+
+---
 
 ## 📫 Connect With Me
 
+- GitHub: [@NsimbaRafael](https://github.com/NsimbaRafael)
+
+---
+
+<p align="center">
+  <i>Building useful software, one feature at a time. 🚀</i>
+</p>
 - GitHub: [@NsimbaRafael](https://github.com/NsimbaRafael)
 
 ---
